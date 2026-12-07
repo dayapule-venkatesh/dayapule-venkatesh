@@ -149,7 +149,7 @@ My current learning and development roadmap:
 
 ---
 
-## 📊 GitHub Analytics
+
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=dayapule-venkatesh&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
