@@ -149,19 +149,6 @@ My current learning and development roadmap:
 
 ---
 
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dayapule-venkatesh&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dayapule-venkatesh&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dayapule-venkatesh&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in discussing software development, exploring new technologies, collaborating on projects, and learning from other developers.
