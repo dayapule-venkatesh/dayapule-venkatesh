@@ -9,6 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dayapule--venkatesh-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/dayapule-venkatesh-00791b213)
 [![LeetCode](https://img.shields.io/badge/LeetCode-venkatesh862-FFA116?style=flat-square&logo=leetcode)](https://leetcode.com/u/venkatesh862)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-000?style=flat-square&logo=vercel)](https://venkatesh-portfolio-swart.vercel.app/)
+[![Interactive Profile](https://img.shields.io/badge/Interactive_Profile-Live-00d4aa?style=flat-square&logo=html5&logoColor=white)](https://dayapule-venkatesh.github.io/)
 
 📍 Hyderabad, India | 📞 +91 6304299793
 
@@ -102,6 +103,18 @@ I'm always open to discussing interesting projects, collaboration opportunities,
 - 📧 **Email:** [dayapulevenkatesh78@gmail.com](mailto:dayapulevenkatesh78@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/dayapule-venkatesh-00791b213](https://linkedin.com/in/dayapule-venkatesh-00791b213)
 - 🌐 **Portfolio:** [venkatesh-portfolio-swart.vercel.app](https://venkatesh-portfolio-swart.vercel.app/)
+
+---
+
+## 🌟 Interactive Profile
+
+<div align="center">
+
+[![Interactive Profile Preview](https://img.shields.io/badge/🚀_Launch_Interactive_Profile-00d4aa?style=for-the-badge&logo=html5&logoColor=white)](https://dayapule-venkatesh.github.io/)
+
+*A fully interactive, animated profile with live GitHub stats, theme toggle, particle effects, and smooth animations — built with vanilla HTML, CSS & JS.*
+
+</div>
 
 ---
 
