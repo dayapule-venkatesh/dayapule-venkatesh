@@ -1,123 +1,178 @@
-<div align="center">
 
 # 👋 Hi, I'm Dayapule Venkatesh
 
-**Full Stack / Backend Developer** — Node.js · Express · React · MongoDB · AI Integration
+### Full Stack Developer · MERN Stack · Backend Engineering · AI Integration
 
-[![Email](https://img.shields.io/badge/Email-dayapulevenkatesh78@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dayapulevenkatesh78@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-dayapule--venkatesh-181717?style=flat-square&logo=github)](https://github.com/dayapule-venkatesh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dayapule--venkatesh-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/dayapule-venkatesh-00791b213)
-[![LeetCode](https://img.shields.io/badge/LeetCode-venkatesh862-FFA116?style=flat-square&logo=leetcode)](https://leetcode.com/u/venkatesh862)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-000?style=flat-square&logo=vercel)](https://venkatesh-portfolio-swart.vercel.app/)
-[![Interactive Profile](https://img.shields.io/badge/Interactive_Profile-Live-00d4aa?style=flat-square&logo=html5&logoColor=white)](https://dayapule-venkatesh.github.io/)
+I'm a Computer Science Engineering graduate specializing in Artificial Intelligence & Machine Learning, passionate about designing and building modern web applications.
 
-📍 Hyderabad, India | 📞 +91 6304299793
+My development focus is on creating reliable, scalable, and user-friendly applications using JavaScript and the MERN stack.
 
-</div>
+I enjoy working across the entire development lifecycle — from designing database schemas and building REST APIs to developing interactive frontends and integrating AI-powered features.
+
+Currently strengthening my software engineering fundamentals, backend development skills, and problem-solving abilities while building practical projects.
 
 ---
 
-## 🧠 About Me
+## 🚀 What I Build
 
-Full Stack / Backend Developer with hands-on experience building production-grade web applications using the **MERN stack**. I specialize in **RESTful API design**, **JWT authentication**, **real-time communication (Socket.IO)**, **NoSQL data modeling**, and **AI API integration**. I enjoy crafting clean, modular architectures (Route → Controller → Service → Model) and shipping features end-to-end — from database design to deployment on Vercel.
-
-- 🎓 **B.Tech in CSE (AI & ML)** — St. Peters Engineering College, CGPA 8.1/10
-- 💼 3 full-stack projects covering auth, real-time chat, AI-powered tooling, and Chrome extensions
-- 🔧 Comfortable with Git/GitHub, CI/CD via Vercel, and third-party services (Cloudinary, Nodemailer)
-
----
-
-## 🛠 Tech Stack
-
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | JavaScript (ES6+), HTML, CSS |
-| **Frontend** | React.js, Redux Toolkit, TipTap, React Router, Context API, Tailwind CSS |
-| **Backend** | Node.js, Express.js, REST APIs, JWT Authentication, Middleware, Socket.IO, Third-party API Integration |
-| **Databases** | MongoDB (Mongoose), MySQL |
-| **Tools & Platforms** | Git, GitHub, Postman, Nodemailer, Cloudinary, Vite, Vercel |
-| **AI Integration** | Google Gemini API, OpenAI API |
+- Full-stack web applications using React, Node.js, Express, and MongoDB.
+- RESTful APIs with authentication, authorization, and modular architecture.
+- Real-time applications using Socket.IO and event-driven communication.
+- AI-powered applications using Google Gemini and OpenAI APIs.
+- Secure authentication systems using JWT, HTTP-only cookies, and email OTP verification.
+- Browser extensions with Chrome Extension Manifest V3.
+- Responsive and interactive user interfaces with modern frontend technologies.
 
 ---
 
-## 🚀 Featured Projects
+## 🧰 Tech Stack
 
-### 📝 [NoteNest](https://github.com/dayapule-venkatesh/NoteNest) — *Full-Stack Note Management Platform*
-**Stack:** React, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, Socket.IO, Gemini/OpenAI APIs
+**Languages & Fundamentals**
 
-- Rich-text editor (TipTap) with search, favorites, trash recovery, responsive UI
-- Modular **Route → Controller → Service → Model** backend architecture
-- **JWT auth** with HTTP-only cookies, email OTP, password recovery, protected routes
-- **AI summaries** via Gemini & OpenAI with extractive fallback & ownership validation
-- **Real-time community chat** with Socket.IO: rooms, typing indicators, online tracking
-- Media uploads via Cloudinary, emails via Nodemailer, deployed on Vercel
+`JavaScript (ES6+)` `HTML5` `CSS3` `SQL` `TypeScript`
 
----
+**Frontend Engineering**
 
-### 💬 [ConnectHub](https://github.com/dayapule-venkatesh/ConnectHub) — *Real-Time Messaging Platform*
-**Stack:** React, Node.js, Express, MongoDB, Mongoose, Socket.IO
+`React.js` `Redux Toolkit` `React Router` `Context API` `Tailwind CSS` `TipTap`
 
-- Private & group chats with instant messaging via Socket.IO room-based communication
-- MongoDB/Mongoose schemas for users, conversations, messages
-- RESTful APIs + auth middleware for auth, conversation & message operations
-- Clean backend organization: routes, controllers, models, middleware
+**Backend Engineering**
 
----
+`Node.js` `Express.js` `REST APIs` `JWT` `Socket.IO` `Mongoose`
 
-### 🧩 [PageMind](https://github.com/dayapule-venkatesh/PageMind) — *AI Chrome Extension (Manifest V3)*
-**Stack:** Chrome Ext (MV3), Node.js, Express, MongoDB, JWT, Gemini/OpenAI APIs
+**Databases**
 
-- Popup UI to **summarize, explain, or rewrite** selected text/page content
-- Content scripts + background service worker for seamless page interaction
-- Backend handles AI requests server-side (API keys never touch the client)
-- **JWT auth** with bcrypt, HTTP-only Secure cookies, protected routes
-- Per-user history in MongoDB: prompts, responses, URLs, timestamps — searchable & deletable
+`MongoDB` `MySQL`
+
+**AI Integration**
+
+`Google Gemini API` `OpenAI API` `LLM Integration`
+
+**Tools & Platforms**
+
+`Git` `GitHub` `Postman` `VS Code` `Vite` `Vercel` `Cloudinary` `Nodemailer`
 
 ---
 
-## 📊 GitHub Stats
+## ⭐ Featured Projects
 
-<div align="center">
+### 📝 NoteNest — Full-Stack Note Management Platform
 
-![Venkatesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dayapule-venkatesh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+A productivity-focused note management application with rich-text editing, AI-powered features, and real-time community communication.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dayapule-venkatesh&layout=compact&theme=tokyonight&hide_border=true)
+**Built with:** React, Redux Toolkit, Node.js, Express, MongoDB, Socket.IO, Tailwind CSS.
 
-</div>
+**Key Engineering Features:**
 
----
+- Rich-text editing with TipTap.
+- JWT authentication with HTTP-only cookies.
+- Email OTP verification and password recovery.
+- AI-powered note summaries and key-point extraction.
+- Note organization, favorites, trash, and recovery.
+- Real-time community chat with Socket.IO.
+- Cloudinary media integration and Nodemailer email services.
 
-## 🎯 Currently Exploring
-
-- System design & scalable backend architectures
-- TypeScript for type-safe full-stack development
-- Docker & Kubernetes for containerization
-- GraphQL as an alternative to REST
-
----
-
-## 📫 Let's Connect
-
-I'm always open to discussing interesting projects, collaboration opportunities, or just geeking out about tech. Feel free to reach out!
-
-- 📧 **Email:** [dayapulevenkatesh78@gmail.com](mailto:dayapulevenkatesh78@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/dayapule-venkatesh-00791b213](https://linkedin.com/in/dayapule-venkatesh-00791b213)
-- 🌐 **Portfolio:** [venkatesh-portfolio-swart.vercel.app](https://venkatesh-portfolio-swart.vercel.app/)
+[View Repository](https://github.com/dayapule-venkatesh/NoteNest)
 
 ---
 
-## 🌟 Interactive Profile
+### 💬 ConnectHub — Real-Time Communication Platform
 
-<div align="center">
+A full-stack messaging application designed for real-time communication with user and admin functionality.
 
-[![Interactive Profile Preview](https://img.shields.io/badge/🚀_Launch_Interactive_Profile-00d4aa?style=for-the-badge&logo=html5&logoColor=white)](https://dayapule-venkatesh.github.io/)
+**Built with:** React, Node.js, Express, MongoDB, Socket.IO.
 
-*A fully interactive, animated profile with live GitHub stats, theme toggle, particle effects, and smooth animations — built with vanilla HTML, CSS & JS.*
+**Key Engineering Features:**
 
-</div>
+- Real-time private and group messaging.
+- Socket.IO-based communication.
+- REST API architecture.
+- Authentication and role-based authorization.
+- MongoDB data modeling with Mongoose.
+- Organized backend using routes, controllers, and middleware.
+
+[View Repository](https://github.com/dayapule-venkatesh/ConnectHub)
 
 ---
 
-<div align="center">
-<i>⭐ Star my repos if you find them useful — it keeps me motivated!</i>
-</div>
+### 🧩 PageMind — AI-Powered Chrome Extension
+
+An AI-powered browser extension that helps users understand, summarize, and rewrite selected webpage content.
+
+**Built with:** Chrome Extension Manifest V3, JavaScript, Node.js, Express, MongoDB, Gemini/OpenAI APIs.
+
+**Key Engineering Features:**
+
+- Summarize and explain selected webpage content.
+- AI-powered text rewriting.
+- Chrome content scripts and background service worker.
+- Backend-managed AI API integration.
+- JWT authentication and protected APIs.
+- User-specific prompt and response history.
+
+[View Repository](https://github.com/dayapule-venkatesh/PageMind)
+
+---
+
+## 🧠 Problem Solving
+
+I actively practice Data Structures & Algorithms using JavaScript and focus on improving logical thinking and problem-solving skills.
+
+**Areas of Practice:**
+
+`Arrays` `Strings` `Hash Maps` `Two Pointers` `Sliding Window` `Recursion` `Sorting` `Searching` `Dynamic Programming`
+
+[LeetCode Profile](https://leetcode.com/u/venkatesh862/)
+
+---
+
+## 🎯 Current Focus
+
+My current learning and development roadmap:
+
+- Advanced JavaScript and TypeScript.
+- Backend architecture and clean code.
+- Database optimization and data modeling.
+- System design fundamentals.
+- Application security and performance.
+- AI integration in full-stack applications.
+
+---
+
+## 🏗️ Engineering Fundamentals
+
+- **Programming:** JavaScript, OOP, asynchronous programming, ES6+.
+- **Computer Science:** Data Structures & Algorithms, DBMS, problem-solving.
+- **Backend:** REST API design, middleware, authentication, authorization.
+- **Databases:** SQL, NoSQL, schema design, aggregation.
+- **Architecture:** Modular code, separation of concerns, reusable components.
+- **Communication:** WebSockets, real-time messaging, HTTP fundamentals.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dayapule-venkatesh&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dayapule-venkatesh&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dayapule-venkatesh&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing software development, exploring new technologies, collaborating on projects, and learning from other developers.
+
+- 💻 **GitHub:** [dayapule-venkatesh](https://github.com/dayapule-venkatesh)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/dayapule-venkatesh-00791b213/)
+- 🧠 **LeetCode:** [venkatesh862](https://leetcode.com/u/venkatesh862/)
+- 🌐 **Portfolio:** [Visit my portfolio](https://venkatesh-portfolio-swart.vercel.app/)
+
+---
+
+### Building. Learning. Solving. Improving. 🚀
+
+⭐ Feel free to explore my repositories, share feedback, and connect with me!
